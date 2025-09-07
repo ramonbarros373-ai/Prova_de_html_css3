@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #d10a0a00;
+    background-color: black;
     color: #f7f7f7;
     text-align: left;
     padding: 20px;
@@ -11,7 +11,7 @@ h3 {
 }
 
 h1 {
-    color: #233e96;
+    color: #1bc54e;
 }
 
 hr {
@@ -20,4 +20,14 @@ hr {
 
 p {
     font-size: 18px;
+}
+.rodape {
+    margin-top: 1000px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+    color: white;
+}
+.t1 {
+    text-align: center;
 }

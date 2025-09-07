@@ -1,7 +1,9 @@
 body {
     font-family: Arial, sans-serif;
-    background-color:black;
-    color: white;
+    background-color: black;
+    color: #f7f7f7;
+    text-align: left;
+    padding: 20px;
 }
 
 p {
