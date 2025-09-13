@@ -1,13 +1,16 @@
 body {
-    font-family: Arial, sans-serif;
-    background-color: black;
-    color: #f7f7f7;
-    text-align: left;
-    padding: 20px;
+  background-color: black;
+  color: #f7f7f7;
+  font-family: Arial, sans-serif;
 }
 
 p {
-    color: blue;
-    text-decoration: underline;
-    font-size: 18px;
+  color: blue;
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+.links a {
+  color: green;
+  font-size: large;
 }

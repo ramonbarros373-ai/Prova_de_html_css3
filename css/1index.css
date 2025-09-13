@@ -1,0 +1,58 @@
+body {
+  background-color: black;
+  color: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+.titulo {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: black;
+}
+
+.navi a {
+  color: #1bc54e;
+  margin: 10px;
+}
+
+.corpo {
+  width: 100vw;
+  height: 500vh;
+  margin: 0;
+  padding: 0;
+}
+
+#t1 {
+  text-align: center;
+  color: red;
+  padding-bottom: 20px;
+  border-bottom: 2px solid white;
+}
+
+#t2 {
+  width: 100px;
+  margin-top: 150px;
+  color: gray;
+}
+
+img {
+  background-color: white;
+  width: 300px;
+  height: 300px;
+  border: 2px solid gray;
+}
+
+.rodape {
+  /*margin-top: 1000px;*/
+  position: fixed;
+  bottom: 0px;
+  width: 100%;
+  border-top: 1px solid #ccc;
+  font-size: 14px;
+  color: white;
+}
+
+.rodape a {
+  color: #1bc54e;
+}
